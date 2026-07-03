@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHRUVA | Luxury Indian Fine Dining</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+</head>
+
+<body>
+
+    <!-- Particle Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow"></div>
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-logo">SHRUVA</div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- =========================
+         NAVBAR
+    ========================= -->
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">SHRUVA</a>
+            <nav>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#chefs">Chefs</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#reservation">Reservation</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
+
+    <section class="hero" id="home">
+        <div class="hero-bg-text">SHRUVA</div>
+        <div class="hero-content">
+            <span class="hero-tagline">✦ Where Heritage Meets Flavor ✦</span>
+            <h1>Authentic Indian Flavors,<br>Crafted For Modern Tastes</h1>
+            <p>Experience India's rich culinary heritage through a luxury dining journey where tradition, artistry, and unforgettable flavors come together.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Reserve Table</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- =========================
+         STATS SECTION
+    ========================= -->
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    
+                    <h2 class="counter" data-target="15000">0</h2>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-card">
+                    
+                    <h2 class="counter" data-target="25">0</h2>
+                    <p>Expert Chefs</p>
+                </div>
+                <div class="stat-card">
+                
+                    <h2 class="counter" data-target="120">0</h2>
+                    <p>Signature Dishes</p>
+                </div>
+                <div class="stat-card">
+                    
+                    <h2 class="counter" data-target="49">0</h2>
+                    <p>Customer Rating (4.9★)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         FEATURED DISHES
+    ========================= -->
+
+    <section class="featured-dishes" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span>Signature Selection</span>
+                <h2>Crafted By Tradition,<br>Served With Elegance</h2>
+            </div>
+            <div class="dishes-grid">
+
+                <!-- Dish 1 -->
+                <div class="dish-card">
+                    <div class="dish-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800" alt="Paneer Shahi Nawabi">
+                        <div class="dish-badge">Chef's Pick</div>
+                    </div>
+                    <div class="dish-content">
+                        <h3>Paneer Shahi Nawabi</h3>
+                        <p>Soft paneer cubes simmered in a rich royal gravy infused with saffron, cream, and aromatic Indian spices.</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">₹699</span>
+                            <span class="dish-tag">🌿 Pure Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="dish-card">
+                    <div class="dish-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd?w=800" alt="Dum Veg Biryani">
+                        <div class="dish-badge">Bestseller</div>
+                    </div>
+                    <div class="dish-content">
+                        <h3>Dum Veg Biryani</h3>
+                        <p>Fragrant basmati rice layered with fresh vegetables, herbs, and traditional dum-cooked spices.</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">₹799</span>
+                            <span class="dish-tag">🌿 Pure Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="dish-card">
+                    <div class="dish-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1631452180539-96aca7d48617?w=800" alt="Malai Kofta Royale">
+                        <div class="dish-badge">Royal Recipe</div>
+                    </div>
+                    <div class="dish-content">
+                        <h3>Malai Kofta Royale</h3>
+                        <p>Delicate cottage cheese dumplings served in a luxurious creamy gravy inspired by royal Indian kitchens.</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">₹649</span>
+                            <span class="dish-tag">🌿 Pure Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         FULL ANIMATED MENU
+    ========================= -->
+
+    <section class="menu-showcase" id="full-menu">
+        <div class="container">
+            <div class="section-header">
+                <span>Our Menu</span>
+                <h2>Explore Every Flavor</h2>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="menu-btn active" data-category="starters"> Starters</button>
+                <button class="menu-btn" data-category="mains">Main Course</button>
+                <button class="menu-btn" data-category="breads"> Breads</button>
+                <button class="menu-btn" data-category="desserts"> Desserts</button>
+                <button class="menu-btn" data-category="drinks"> Beverages</button>
+            </div>
+
+            <div class="menu-grid">
+
+                <!-- ===== STARTERS ===== -->
+                <div class="menu-item starters">
+                    <div class="menu-item-img">
+                        <img src="assets/images/samosa.jpg" alt="Samosa">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>samosa</h3>
+                        <p>A crispy golden pastry stuffed with perfectly spiced potatoes and traditional Indian flavors.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Medium</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹199</span>
+                </div>
+
+                <div class="menu-item starters">
+                    <div class="menu-item-img">
+                        <img src="assets/images/Dahi-Kebab.jpg" alt="Dahi Kebab">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Dahi Kebab</h3>
+                        <p>Crispy yogurt kebabs with green chutney, a royal Awadhi classic</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Mild</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹449</span>
+                </div>
+
+                <div class="menu-item starters">
+                    <div class="menu-item-img">
+                        <img src="assets/images/seekh-kabab-veg.jpg" alt="Veg Seekh Kebab">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Veg Seekh Kebab</h3>
+                        <p>Minced vegetables & cheese blended with aromatic spices on skewers</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Medium</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹429</span>
+                </div>
+
+                <div class="menu-item starters">
+                    <div class="menu-item-img">
+                        <img src="assets/images/Hara-Bhara-Kabab.jpg" alt="Hara Bhara Kebab">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Hara Bhara Kebab</h3>
+                        <p>Spinach, peas & paneer patties with mint chutney</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Mild</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹399</span>
+                </div>
+
+                <!-- ===== MAINS ===== -->
+                <div class="menu-item mains">
+                    <div class="menu-item-img">
+                        <img src="assets/images/ShahiPaneer1.jpg" alt="Shahi Paneer">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Shahi Paneer</h3>
+                        <p>Royal creamy curry with fresh paneer in saffron-infused sauce</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Mild</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹699</span>
+                </div>
+
+                <div class="menu-item mains">
+                    <div class="menu-item-img">
+                        <img src="assets/images/dal-bhukhara.jpg" alt="Dal Bukhara">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Dal Bukhara</h3>
+                        <p>Slow cooked black lentils with cream & butter, simmered overnight</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Mild</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹599</span>
+                </div>
+
+                <div class="menu-item mains">
+                    <div class="menu-item-img">
+                        <img src="assets/images/malai-kofta.jpg" alt="Malai Kofta">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Malai Kofta</h3>
+                        <p>Cottage cheese & dry fruit dumplings in luxurious saffron gravy</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Mild</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹649</span>
+                </div>
+
+                <div class="menu-item mains">
+                    <div class="menu-item-img">
+                        <img src="assets/images/veg-dum-briyani.jpg" alt="Dum Veg Biryani">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Dum Veg Biryani</h3>
+                        <p>Fragrant basmati rice slow cooked with seasonal vegetables & whole spices</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Medium</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹799</span>
+                </div>
+
+                <!-- ===== BREADS ===== -->
+                <div class="menu-item breads">
+                    <div class="menu-item-img">
+                        <img src="assets/images/butter-naan.jpg" alt="Butter Naan">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Butter Naan</h3>
+                        <p>Soft leavened bread baked in tandoor, brushed with golden butter</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Classic</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹129</span>
+                </div>
+
+                <div class="menu-item breads">
+                    <div class="menu-item-img">
+                        <img src="assets/images/stuffed-kulcha.jpg" alt="Stuffed Kulcha">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Stuffed Kulcha</h3>
+                        <p>Spiced potato & paneer stuffed bread baked to golden perfection</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Mild</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹179</span>
+                </div>
+
+                <div class="menu-item breads">
+                    <div class="menu-item-img">
+                        <img src="assets/images/Lachha-Paratha.jpg" alt="Laccha Paratha">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Laccha Paratha</h3>
+                        <p>Multi-layered flaky whole wheat paratha, crispy & aromatic</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Classic</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹149</span>
+                </div>
+
+                <div class="menu-item breads">
+                    <div class="menu-item-img">
+                        <img src="assets/images/garlic-naan.jpg" alt="Garlic Naan">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Garlic Naan</h3>
+                        <p>Tandoor-baked naan generously topped with roasted garlic & herbs</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Aromatic</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹149</span>
+                </div>
+
+                <!-- ===== DESSERTS ===== -->
+                <div class="menu-item desserts">
+                    <div class="menu-item-img">
+                        <img src="assets/images/gulab-jamun.jpg" alt="Gulab Jamun">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Gulab Jamun</h3>
+                        <p>Soft milk solid dumplings soaked in rose-saffron sugar syrup</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌹 Signature</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹249</span>
+                </div>
+
+                <div class="menu-item desserts">
+                    <div class="menu-item-img">
+                        <img src="assets/images/saffron-phirni.jpg" alt="Phirni">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Saffron Phirni</h3>
+                        <p>Chilled rice pudding infused with saffron, cardamom & rose water</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Royal</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹299</span>
+                </div>
+
+                <div class="menu-item desserts">
+                    <div class="menu-item-img">
+                        <img src="assets/images/falooda.jpg" alt=" Faluda">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Faluda</h3>
+                        <p>Traditional Indian ice cream with vermicelli, basil seeds & rose syrup</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">❄️ Chilled</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹349</span>
+                </div>
+
+                <div class="menu-item desserts">
+                    <div class="menu-item-img">
+                        <img src="assets/images/rasmalai.jpg" alt="Rasmalai">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Rasmalai</h3>
+                        <p>Soft paneer discs soaked in chilled saffron-infused milk</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Classic</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹279</span>
+                </div>
+
+                <!-- ===== STARTERS EXTRA ===== -->
+                <div class="menu-item starters">
+                    <div class="menu-item-img">
+                        <img src="assets/images/aloo-tikki-chat.jpg" alt="Aloo Tikki Chaat">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Aloo Tikki Chaat</h3>
+                        <p>Crispy spiced potato patties topped with yogurt, tamarind & chutneys</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Spicy</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹349</span>
+                </div>
+
+                <div class="menu-item starters">
+                    <div class="menu-item-img">
+                        <img src="assets/images/stuffed-mushroom.jpg" alt="Stuffed Mushroom">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Stuffed Mushroom Tikka</h3>
+                        <p>Button mushrooms filled with spiced paneer & herbs, tandoor roasted</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Medium</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹479</span>
+                </div>
+
+                <!-- ===== MAINS EXTRA ===== -->
+                <div class="menu-item mains">
+                    <div class="menu-item-img">
+                        <img src="assets/images/paneer-lababdar.jpg" alt="Paneer Lababdar">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Paneer Lababdar</h3>
+                        <p>Rich tomato-onion gravy with thick slices of paneer & kasuri methi</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Medium</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹649</span>
+                </div>
+
+                <div class="menu-item mains">
+                    <div class="menu-item-img">
+                        <img src="assets/images/kadai-paneer.jpg" alt="Kadai Paneer">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Kadai Paneer</h3>
+                        <p>Paneer & capsicum cooked in a bold kadai masala with whole spices</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌶️ Spicy</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹629</span>
+                </div>
+
+                <!-- ===== BREADS EXTRA ===== -->
+                <div class="menu-item breads">
+                    <div class="menu-item-img">
+                        <img src="assets/images/missi-roti.jpg" alt="Missi Roti">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Missi Roti</h3>
+                        <p>Whole wheat & gram flour flatbread with carom seeds & fresh herbs</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Rustic</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹119</span>
+                </div>
+
+                <div class="menu-item breads">
+                    <div class="menu-item-img">
+                        <img src="assets/images/cheese-naan.jpg" alt="Cheese Naan">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Cheese Naan</h3>
+                        <p>Tandoor-baked naan stuffed with molten cheese & topped with butter</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Indulgent</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹199</span>
+                </div>
+
+                <!-- ===== DESSERTS EXTRA ===== -->
+                <div class="menu-item desserts">
+                    <div class="menu-item-img">
+                        <img src="assets/images/gajar-halwa.jpg" alt="Gajar Ka Halwa">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Gajar Ka Halwa</h3>
+                        <p>Slow-cooked carrot pudding with khoya, cardamom & golden raisins</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🥕 Seasonal</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹269</span>
+                </div>
+
+                <div class="menu-item desserts">
+                    <div class="menu-item-img">
+                        <img src="assets/images/moong-dal-halwa.jpg" alt="Moong Dal Halwa">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Moong Dal Halwa</h3>
+                        <p>Rich roasted lentil pudding with ghee, saffron & dry fruits</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">✨ Royal</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹289</span>
+                </div>
+
+                <!-- ===== DRINKS EXTRA ===== -->
+                <div class="menu-item drinks">
+                    <div class="menu-item-img">
+                        <img src="assets/images/thandai.jpg" alt="Thandai">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Royal Thandai</h3>
+                        <p>Chilled milk drink with nuts, rose petals, cardamom & saffron — a festive classic</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌹 Festive</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹269</span>
+                </div>
+
+                <div class="menu-item drinks">
+                    <div class="menu-item-img">
+                        <img src="assets/images/kokum-sharbat.jpg" alt="Kokum Sharbat">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Kokum Sharbat</h3>
+                        <p>Tangy kokum cooler with rock salt & cumin — naturally cooling & digestive</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🍹 Tangy</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹199</span>
+                </div>
+
+                <!-- ===== DRINKS ===== -->
+                <div class="menu-item drinks">
+                    <div class="menu-item-img">
+                        <img src="assets/images/Masala-Chai.jpg" alt="Masala Chai">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Masala Chai</h3>
+                        <p>Traditional Indian spiced tea brewed with ginger, cardamom & milk</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">☕ Warm</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹199</span>
+                </div>
+
+                <div class="menu-item drinks">
+                    <div class="menu-item-img">
+                        <img src="assets/images/rose-sharbat.jpg" alt="Rose Sharbat">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Rose Sharbat</h3>
+                        <p>Chilled rose water drink with basil seeds & a hint of saffron</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🌹 Refreshing</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹229</span>
+                </div>
+
+                <div class="menu-item drinks">
+                    <div class="menu-item-img">
+                        <img src="assets/images/mango-lassi.jpg" alt="Mango Lassi">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Mango Lassi</h3>
+                        <p>Thick chilled yogurt smoothie blended with Alphonso mango pulp</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🥭 Seasonal</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹249</span>
+                </div>
+
+                <div class="menu-item drinks">
+                    <div class="menu-item-img">
+                        <img src="assets/images/virgin-mojito.jpg" alt="Virgin Mojito">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Virgin Mojito</h3>
+                        <p>Fresh mint, lime & soda with a dash of lemon & rock salt</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-spice">🍃 Fresh</span>
+                            <span class="tag-veg">🌿 Veg</span>
+                        </div>
+                    </div>
+                    <span class="menu-price">₹219</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         ABOUT SHRUVA
+    ========================= -->
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200" alt="Luxury Restaurant">
+                    <div class="about-image-badge">
+                        <span>Since</span>
+                        <strong>2023</strong>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span>About SHRUVA</span>
+                    <h2>A Celebration Of<br>India's Rich Culinary Heritage</h2>
+                    <p>SHRUVA is a luxury vegetarian fine-dining destination where timeless Indian traditions meet contemporary elegance. Every dish is thoughtfully crafted using authentic recipes, premium ingredients, and modern presentation techniques.</p>
+                    <p>Inspired by royal Indian kitchens and regional flavors, SHRUVA offers an immersive dining experience that honors heritage while embracing innovation.</p>
+                    <a href="#reservation" class="btn btn-primary">Reserve Your Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         OUR STORY / TIMELINE
+    ========================= -->
+
+    <section class="timeline" id="story">
+        <div class="container">
+            <div class="section-header">
+                <span>Our Journey</span>
+                <h2>The Story Behind SHRUVA</h2>
+            </div>
+            <div class="timeline-wrapper">
+
+                <div class="timeline-item">
+                    <div class="year">2018</div>
+                    <div class="content">
+                        <h3>The Dream Begins</h3>
+                        <p>A vision was born to create a luxury vegetarian dining experience inspired by India's culinary heritage.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="year">2020</div>
+                    <div class="content">
+                        <h3>Recipe Research</h3>
+                        <p>Traditional recipes were collected from different regions of India and refined for modern fine dining.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="year">2023</div>
+                    <div class="content">
+                        <h3>SHRUVA Opens</h3>
+                        <p>SHRUVA welcomed its first guests with a unique blend of luxury, heritage, and vegetarian excellence.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="year">2025</div>
+                    <div class="content">
+                        <h3>A New Milestone</h3>
+                        <p>Recognized as one of the most admired vegetarian fine-dining experiences in the region.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         FOUNDER SECTION
+    ========================= -->
+
+    <section class="founder" id="founder">
+        <div class="container">
+            <div class="founder-wrapper">
+                
+                <div class="founder-content">
+                    <span>Founder</span>
+                    <h2>The Vision Behind SHRUVA</h2>
+                    <p>SHRUVA was created with a simple vision — to celebrate India's rich vegetarian culinary heritage through a modern luxury dining experience.</p>
+                    <p>Every detail, from the ambiance to the menu, reflects a commitment to authenticity, elegance, and unforgettable hospitality.</p>
+                    <h4>Ruchi Gupta</h4>
+                    <small>Founder & Creative Director</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         CHEF TEAM
+    ========================= -->
+
+    <section class="chefs" id="chefs">
+        <div class="container">
+            <div class="section-header">
+                <span>Our Experts</span>
+                <h2>Meet The Culinary Masters</h2>
+            </div>
+            <div class="chef-grid">
+
+                <div class="chef-card">
+                    <img src="assets/images/chef1.png" alt="Chef">
+                    <div class="chef-content">
+                        <h3>Chef Arjun Sharma</h3>
+                        <p>Executive Chef</p>
+                    </div>
+                </div>
+
+                <div class="chef-card">
+                    <img src="assets/images/chef3.png" alt="Chef">
+                    <div class="chef-content">
+                        <h3>Chef Meera Kapoor</h3>
+                        <p>Vegetarian Cuisine Specialist</p>
+                    </div>
+                </div>
+
+                <div class="chef-card">
+                    <img src="assets/images/chef2.png" alt="Chef">
+                    <div class="chef-content">
+                        <h3>Chef Raj Malhotra</h3>
+                        <p>Fine Dining Expert</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         GALLERY
+    ========================= -->
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span>Gallery</span>
+                <h2>Moments Of Luxury & Flavor</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/images/gallery1.jpg" alt="Gallery">
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery2.jpg" alt="Gallery">
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery3.jpg" alt="Gallery">
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery4.jpg" alt="Gallery">
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery5.jpg" alt="Gallery">
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery6.jpg" alt="Gallery">
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         TESTIMONIALS
+    ========================= -->
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span>Testimonials</span>
+                <h2>What Our Guests Say</h2>
+            </div>
+            <div class="testimonial-grid">
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p>The ambiance is breathtaking and the vegetarian menu is unlike anything I have experienced before.</p>
+                    <h4>Priya Sharma</h4>
+                    <span>★★★★★</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p>Every dish felt like a work of art. SHRUVA truly delivers a luxury dining experience.</p>
+                    <h4>Rahul Mehta</h4>
+                    <span>★★★★★</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p>Authentic Indian flavors presented with elegance. Highly recommended.</p>
+                    <h4>Ananya Kapoor</h4>
+                    <span>★★★★★</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         RESERVATION
+    ========================= -->
+
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="section-header">
+                <span>Book A Table</span>
+                <h2>Reserve Your Dining Experience</h2>
+            </div>
+            <div class="reservation-wrapper">
+                <form class="reservation-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <input type="number" placeholder="Number of Guests" required>
+                    <input type="date" required>
+                    <input type="time" required>
+                    <button type="submit" class="btn btn-primary">Reserve Table</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         CONTACT
+    ========================= -->
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span>Contact Us</span>
+                <h2>Visit SHRUVA</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>📍 Address</h3>
+                    <p>123 Heritage Avenue,<br>New Delhi, India</p>
+                </div>
+                <div class="contact-card">
+                    <h3>📞 Phone</h3>
+                    <p>+91 98765 43210</p>
+                </div>
+                <div class="contact-card">
+                    <h3>✉️ Email</h3>
+                    <p>reservations@shruva.com</p>
+                </div>
+                <div class="contact-card">
+                    <h3>🕒 Opening Hours</h3>
+                    <p>Mon - Sun<br>12:00 PM - 11:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col">
+                    <h2>SHRUVA</h2>
+                    <p>Where Heritage Meets Flavor. A luxury vegetarian fine-dining experience inspired by India's rich culinary traditions.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reservation">Reservation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Sunday</p>
+                    <p>12:00 PM - 11:00 PM</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Get updates about seasonal menus and special events.</p>
+                    <form class="newsletter">
+                        <input type="email" placeholder="Enter Email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 SHRUVA. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
